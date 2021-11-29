@@ -5,7 +5,7 @@
  ````
 #### **Copycat**
  ````
- Copycat engine clones the Engine on channel 0, all paramters are added to the original paramters.
+ Copycat engine clones the Engine on channel 0, all parameters are added to the original parameters.
  Copycat was created specially for the polyphonic midi setup.
  
  Parameters:
