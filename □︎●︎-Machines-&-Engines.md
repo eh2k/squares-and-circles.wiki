@@ -1,9 +1,9 @@
 ### GND
- * **---**
+#### **---**
  ````
  <Empty> engine - output is GND - no parameters
  ````
- * **Copycat**
+#### **Copycat**
  ````
  Copycat engine clones the Engine on channel 0, all paramters are added to the original paramters.
  
