@@ -179,6 +179,13 @@ Parameters:
  - CH-Dec
  - OH-Dec
 ````
+#### **Djembe**
+> FAUST generated Djembe-Model [More Info](https://faustlibraries.grame.fr/libs/physmodels/#pmdjembe)
+````
+Parameters:
+ - Freq
+ - ...
+````
 ### M-OSC
 #### **Waveforms**
 ````
