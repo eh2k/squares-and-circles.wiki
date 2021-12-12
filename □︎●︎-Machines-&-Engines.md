@@ -24,7 +24,7 @@
   - Note: 1/12V per Note
  ````
 
- * **LFO**
+#### **LFO**
  ````
  LFO-Engine generates Sine, Triangle, Square, Steps, Noise LFOs.
  
@@ -56,7 +56,7 @@
   - Tone
   - Decay
  ````
-* **Analog SD**
+#### **Analog SD**
 ````
 Parameters:
  - Pitch
@@ -64,7 +64,7 @@ Parameters:
  - Tone
  - Decay
 ````
-* **Analog HH**
+#### **Analog HH**
 ````
 Parameters:
  - Pitch
@@ -72,7 +72,7 @@ Parameters:
  - Tone
  - Decay
 ````
-* **Analog HH2**
+#### **Analog HH2**
 ````
 Parameters:
  - Pitch
@@ -80,7 +80,7 @@ Parameters:
  - Tone
  - Decay
 ````
-* **909ish-BD**
+#### **909ish-BD**
 ````
 Parameters:
  - Pitch
@@ -88,7 +88,7 @@ Parameters:
  - Tone
  - Decay
 ````
-* **909ish-SD**
+#### **909ish-SD**
 ````
 Parameters:
  - Pitch
@@ -96,7 +96,7 @@ Parameters:
  - Tone
  - Decay
 ````
-* **909-CH-OH**
+#### **909-CH-OH**
 ````
 Parameters:
  - 
@@ -104,7 +104,7 @@ Parameters:
  - CH-Dec
  - OH-Dec
 ````
-* **909-OH**
+#### **909-OH**
 ````
 Parameters:
  - Fine
@@ -112,7 +112,7 @@ Parameters:
  - Start
  - End
 ````
-* **909-Ride**
+#### **909-Ride**
 ````
 Parameters:
  - Fine
@@ -120,7 +120,7 @@ Parameters:
  - Start
  - End
 ````
-* **808ish-BD**
+#### **808ish-BD**
 ````
 Parameters:
  - Pitch
@@ -128,7 +128,7 @@ Parameters:
  - Tone
  - Decay
 ````
-* **808ish-SD**
+#### **808ish-SD**
 ````
 Parameters:
  - Pitch
@@ -136,7 +136,7 @@ Parameters:
  - Tone
  - Decay
 ````
-* **808ish-CH-OH**
+#### **808ish-CH-OH**
 ````
 Parameters:
  - 
@@ -144,12 +144,12 @@ Parameters:
  - CH-Dec
  - OH-Dec
 ````
-* **808ish-HiHat**
+#### **808ish-HiHat**
 ````
 Parameters:
  - Decay
 ````
-* **FM-Drum**
+#### **FM-Drum**
 ````
 Parameters:
  - Freq.
@@ -158,7 +158,7 @@ Parameters:
  - Decay
 ````
 
-* **TR707-Drum**
+#### **TR707-Drum**
 
 > 8Bit-Samples from TR707 ROM [details](https://github.com/eh2k/squares-and-circles/blob/main/src/tr707/Notes.txt)
 
@@ -169,7 +169,7 @@ Parameters:
  - Start
  - End
 ````
-* **TR707-CH-OH**
+#### **TR707-CH-OH**
 ````
 TR707 Hihats - TR - Closed-Highat, CV - Open-Highhat
 
@@ -180,7 +180,7 @@ Parameters:
  - OH-Dec
 ````
 ### M-OSC
-* **Waveforms**
+#### **Waveforms**
 ````
 Parameters:
  - Freq.
@@ -190,7 +190,7 @@ Parameters:
  - Decay
  - Attack
 ````
-* **Virt.Analog**
+#### **Virt.Analog**
 ````
 Parameters:
  - Freq
@@ -200,7 +200,7 @@ Parameters:
  - DecLPG
  - Color
 ````
-* **Waveshaping**
+#### **Waveshaping**
 ````
 Parameters:
  - Freq
@@ -210,7 +210,7 @@ Parameters:
  - DecLPG
  - Color
 ````
-* **FM**
+#### **FM**
 ````
 Parameters:
  - Freq
@@ -220,7 +220,7 @@ Parameters:
  - DecLPG
  - Color
 ````
-* **Grain**
+#### **Grain**
 ````
 Parameters:
  - Freq
@@ -230,7 +230,7 @@ Parameters:
  - DecLPG
  - Color
 ````
-* **Additive**
+#### **Additive**
 ````
 Parameters:
  - Freq
@@ -240,7 +240,7 @@ Parameters:
  - DecLPG
  - Color
 ````
-* **Wavetable**
+#### **Wavetable**
 ````
 Parameters:
  - Freq
@@ -250,7 +250,7 @@ Parameters:
  - DecLPG
  - Color
 ````
-* **Chord**
+#### **Chord**
 ````
 Parameters:
  - Freq
@@ -261,7 +261,7 @@ Parameters:
  - Color
 ````
 
-* **Resonator**
+#### **Resonator**
 ````
 Parameters:
  - Model
@@ -272,7 +272,7 @@ Parameters:
 ````
 
 ### Stereo-FX
- * Reverb
+#### **Reverb**
  ````
  Parameters:
  - D/W
@@ -281,7 +281,7 @@ Parameters:
  - Gain
  ````
 
-* **Rev-Dattorro**
+#### **Rev-Dattorro**
 > FAUST generated Reverb [More Info](https://faustlibraries.grame.fr/libs/reverbs/#redattorro_rev)
 ````
 Parameters:
@@ -290,5 +290,5 @@ Parameters:
 ````
 
 ### C64
- * SID
- * SAM
+#### SID
+#### SAM
