@@ -157,6 +157,28 @@ Parameters:
  - FM
  - Decay
 ````
+
+* **TR707-Drum**
+
+> 8Bit-Samples from TR707 ROM [details](https://github.com/eh2k/squares-and-circles/blob/main/src/tr707/Notes.txt)
+
+````
+Parameters:
+ - Freq
+ - Sample [ BD01, BD02, SD01, SD02, CP, ... ]
+ - Start
+ - End
+````
+* **TR707-CH-OH**
+````
+TR707 Hihats - TR - Closed-Highat, CV - Open-Highhat
+
+Parameters:
+ - 
+ - CH-Lev
+ - CH-Dec
+ - OH-Dec
+````
 ### M-OSC
 * **Waveforms**
 ````
@@ -238,71 +260,7 @@ Parameters:
  - DecLPG
  - Color
 ````
-* **VowelAndSpeech**
-````
-Parameters:
- - Freq
- - Harm
- - Timbre
- - Morph
- - DecLPG
- - Color
-````
-* **Swarm**
-````
-Parameters:
- - Freq
- - Harm
- - Timbre
- - Morph
- - Decay
- - AuxMix
-````
-* **Noise**
-````
-Parameters:
- - Cutoff
- - LP/HP
- - Clock
- - Q
- - Decay
- - AuxMix
-````
-* **Particle**
-````
-Parameters:
- - Freq
- - Harm
- - Timbre
- - Morph
- - Decay
- - AuxMix
-````
-* **String**
-````
-Parameters:
- - Freq
- - Harm
- - Timbre
- - Decay
-````
-* **Modal**
-````
-Parameters:
- - Freq
- - Harm
- - Timbre
- - Decay
-````
-### Stereo-FX
- * Reverb
- ````
- Parameters:
- - D/W
- - Reverb
- - Damp
- - Gain
- ````
+
 * **Resonator**
 ````
 Parameters:
@@ -312,39 +270,25 @@ Parameters:
  - Damping
  - Pos
 ````
-* **Gated-Reverb**
-````
-Parameters:
- - D/W
- - PreD
- - G-Time
- - Damp
-````
-* **Reverb-HP-LP**
-````
-Parameters:
- - D/W
- - Reverb
- - HP
- - LP
-````
- * Delay
+
+### Stereo-FX
+ * Reverb
  ````
  Parameters:
- - BPM/div
- - Color
- - Pan
- - Feedb
+ - D/W
+ - Reverb
+ - Damp
+ - Gain
  ````
- 
-### DEV (Experimental)
- * **CPU-Monitor**
- ````
- CPU-Monitor shows how many cpu is used for generating a 24-sample-frame. 
- 
- Paramters:
-   - x nops - controls a nop loop - for artificially slow down the processing
- ````
- * ...
- ````
- ````
+
+* **Rev-Dattorro**
+> FAUST generated Reverb [More Info](https://faustlibraries.grame.fr/libs/reverbs/#redattorro_rev)
+````
+Parameters:
+ - D/W
+ - ...
+````
+
+### C64
+ * SID
+ * SAM
