@@ -295,6 +295,15 @@ Parameters:
  - D/W
  - ...
 ````
+#### **Delay**
+> Delay (with MIDI Clock support)
+````
+Parameters:
+ - Time (ms or x/32 Midi-Clock)
+ - Color
+ - Pan
+ - Feedback
+````
 
 ### C64
 #### SID
