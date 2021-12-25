@@ -150,15 +150,6 @@ Parameters:
 Parameters:
  - Decay
 ````
-#### **FM-Drum**
-````
-Parameters:
- - Freq.
- - Noise
- - FM
- - Decay
-````
-
 #### **TR707-Drum**
 
 > 8Bit-Samples from TR707 ROM [details](https://github.com/eh2k/squares-and-circles/blob/main/src/tr707/Notes.txt)
@@ -180,12 +171,29 @@ Parameters:
  - CH-Dec
  - OH-Dec
 ````
+#### **FM-Drum**
+````
+Parameters:
+ - Freq.
+ - Noise
+ - FM
+ - Decay
+````
 #### **Djembe**
 > FAUST generated Djembe-Model [More Info](https://faustlibraries.grame.fr/libs/physmodels/#pmdjembe)
 ````
 Parameters:
  - Freq
  - ...
+````
+#### **Clap [Stereo]**
+> my desperate attempt to create a clap engine
+````
+Parameters:
+ - Pitch
+ - Decay
+ - Crispy
+ - Diffuse
 ````
 ### M-OSC
 #### **Waveforms**
@@ -269,7 +277,7 @@ Parameters:
  - Color
 ````
 
-#### **Resonator**
+#### **Resonator [Stereo]**
 ````
 Parameters:
  - Model
@@ -279,8 +287,8 @@ Parameters:
  - Pos
 ````
 
-### Stereo-FX
-#### **Reverb**
+### FX
+#### **Reverb [Stereo]**
  ````
  Parameters:
  - D/W
@@ -289,14 +297,14 @@ Parameters:
  - Gain
  ````
 
-#### **Rev-Dattorro**
+#### **Rev-Dattorro [Stereo]**
 > FAUST generated Reverb [More Info](https://faustlibraries.grame.fr/libs/reverbs/#redattorro_rev)
 ````
 Parameters:
  - D/W
  - ...
 ````
-#### **Delay**
+#### **Delay [Stereo]**
 > Delay (with MIDI Clock support)
 ````
 Parameters:
@@ -305,7 +313,6 @@ Parameters:
  - Pan
  - Feedback
 ````
-
-### C64
-#### SID
+### SPEECH
+#### LPC
 #### SAM
