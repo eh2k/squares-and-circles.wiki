@@ -3,7 +3,7 @@
  ````
  <Empty> engine - output is GND - no parameters
  ````
-#### **Copycat**
+<!-- #### **Copycat**
  ````
  Copycat engine clones the Engine on channel 0, all parameters are added to the original parameters.
  Copycat was created specially for the polyphonic midi setup.
@@ -11,8 +11,9 @@
  Parameters:
   - depends on the channel-0 engine.
  ````
+-->
 ### CV
- * **V/OCT**
+#### **V/OCT**
  ````
  V/OCT-Engine sets the the output voltage, according the Octave and Note paramters. 
  The CV-input voltage is added to the output. 
@@ -46,9 +47,9 @@
  ````
 
 ### Drums
- * **Analog-BD**
+#### **Analog-BD**
  ````
- The best virtual analog basedrum of the world ;-)
+ The best virtual analog base drum of the world ;-)
  
  Parameters:
   - Pitch
