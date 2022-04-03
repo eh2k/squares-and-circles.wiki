@@ -313,9 +313,9 @@ Parameters:
  - Pan
  - Feedback
 ````
-#### **Gated-Reverb**
+#### **Gated-Reverb [Stereo]**
 > Gated-Reverb from the OEM1.zip (http://www.spinsemi.com/programs.php)
-#### **Reverb+HP+LP**
+#### **Reverb+HP+LP [Stereo]**
 > Algorithm from http://www.spinsemi.com/programs.php#:~:text=Dave%20Spinkler-,dance_ir_h_l.spn,-Reverb%2BFlange%2BLP
 ### SPEECH
 #### LPC
