@@ -28,11 +28,9 @@ struct PolyVAEngine : public machine::MidiEngine
     float decay = 0.5f;
     float hf = 1.f;
 
-    float out[machine::FRAME_BUFFER_SIZE];
-    float aux[machine::FRAME_BUFFER_SIZE];
-
-    float bufferOut[machine::FRAME_BUFFER_SIZE];
-    float bufferAux[machine::FRAME_BUFFER_SIZE];
+    float polyBuff[machine::FRAME_BUFFER_SIZE];
+    float voiceBuff[machine::FRAME_BUFFER_SIZE];
+    float dummy[machine::FRAME_BUFFER_SIZE];
 
     PolyVAEngine()
     {
@@ -74,20 +72,19 @@ struct PolyVAEngine : public machine::MidiEngine
             p.morph = morph;
             p.harmonics = harmonics;
 
-            voice[i].Render(p, out, aux, FRAME_BUFFER_SIZE, &enveloped[i]);
+            voice[i].Render(p, voiceBuff, dummy, FRAME_BUFFER_SIZE, &enveloped[i]);
 
             lpg[i].ProcessPing(0.5f, short_decay, decay_tail, hf);
 
             for (int s = 0; s < FRAME_BUFFER_SIZE; s++)
             {
-                bufferOut[s] += (out[s] * lpg[i].gain());
-                bufferAux[s] += (aux[s] * lpg[i].gain());
+                polyBuff[s] += (voiceBuff[s] * lpg[i].gain());
             }
 
             parameters[i].trigger = plaits::TriggerState::TRIGGER_LOW;
         }
 
-        of.push(bufferOut, FRAME_BUFFER_SIZE);
+        of.push(polyBuff, FRAME_BUFFER_SIZE);
     }
 
     void OnMidiNote(uint8_t key, uint8_t velocity) override // NoteOff: velocity == 0
