@@ -54,8 +54,7 @@ struct PolyVAEngine : public machine::MidiEngine
 
     void process(const machine::ControlFrame &frame, OutputFrame &of) override
     {
-        std::fill_n(bufferOut, FRAME_BUFFER_SIZE, 0);
-        std::fill_n(bufferAux, FRAME_BUFFER_SIZE, 0);
+        std::fill_n(polyBuff, FRAME_BUFFER_SIZE, 0);
 
         const float short_decay = (200.0f * FRAME_BUFFER_SIZE) / SAMPLE_RATE *
                                   stmlib::SemitonesToRatio(-96.0f * decay);
@@ -113,7 +112,7 @@ struct PolyVAEngine : public machine::MidiEngine
     }
 };
 
-static void init_midi_engine()
+void init_midi_engine()
 {
     machine::add<PolyVAEngine>("MIDI", "Virt.Analog");
 }
