@@ -1,5 +1,7 @@
 # MidiEngine
 
+https://github.com/eh2k/squares-and-circles/blob/main/src/polyVA.cxx
+
 ````c++
 #include "machine.h"
 #include "plaits/dsp/engine/virtual_analog_engine.h"
