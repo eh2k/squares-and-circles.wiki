@@ -10,7 +10,8 @@
 
 <hr/>
 
-<img src="https://user-images.githubusercontent.com/11786292/199580688-0b3d80ce-8136-4139-8cac-efaedf0de5ee.jpg" width="500"/>
+![SC3D](https://user-images.githubusercontent.com/11786292/199604413-df9e67ec-d06c-41ec-8157-a3b8d10549f0.jpg)
+
 <img src="https://user-images.githubusercontent.com/11786292/199604075-6a593156-841b-4c04-85b4-e77a4af4fcfe.jpg"/>
 
 
