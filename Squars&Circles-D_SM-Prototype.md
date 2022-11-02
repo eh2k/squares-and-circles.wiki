@@ -5,6 +5,7 @@
 * 2 x Audio-Out (C,D)
 * 3 x Buttons + 1 Led
 * 2 x Encoder
+* 128x64 Oled
 * Midi-In or Led-Button
 
 <hr/>
