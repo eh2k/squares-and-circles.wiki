@@ -1,5 +1,6 @@
 <img align="right" src="https://user-images.githubusercontent.com/11786292/199580713-4a395f1d-ecd9-46da-8158-f1142c7eca94.svg" width="250" />
 
+* 10HP
 * 8 x Trigs/CVs (1-8)
 * 2 x Audio-In (A,B)
 * 2 x Audio-Out (C,D)
