@@ -4,7 +4,8 @@
 * 8 x Trigs/CVs (1-8)
 * 2 x Audio-In (A,B)
 * 2 x Audio-Out (C,D)
-* 3 x Buttons + 1 Led
+* 3 x Buttons
+* 1 Led
 * 2 x Encoder
 * 128x64 Oled Display
 * Midi-In or Led-Button
