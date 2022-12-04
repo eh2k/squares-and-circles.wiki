@@ -35,9 +35,9 @@
   - Param
   - Phase
  ````
- * **Envelope**
+#### **Envelope**
  ````
- LFO-Engine genereates ADSR Envelope.
+ Envelope-Engine genereates ADSR Envelope.
  
  Paramters:
   - Attack
@@ -49,8 +49,6 @@
 ### Drums
 #### **Analog-BD**
  ````
- The best virtual analog base drum of the world ;-)
- 
  Parameters:
   - Pitch
   - Drive
