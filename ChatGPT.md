@@ -52,7 +52,7 @@ It's also a good idea to include a Glossary of terms for users who may not be fa
 Please let me know if you have any further questions or if there is anything else I can help you with.
 
 --------
-**eh2k**: The user interface is wimilar to Monomachine and Machinedrum. We have basically 4 configurable tracks. Each track can be assigned with a synthesizer machine, controlled by a trigger and CV input. As there are mono and stereo machines, the generated audio signal is routed to one or two neighbor DAC outputs by default. E.g you can chain the mono audio signal from an oscillator machine to the neighbor fx-machine with stereo-outputs.
+**eh2k**: The user interface is similar to Monomachine and Machinedrum. We have basically 4 configurable tracks. Each track can be assigned with a synthesizer machine, controlled by a trigger and CV input. As there are mono and stereo machines, the generated audio signal is routed to one or two neighbor DAC outputs by default. E.g you can chain the mono audio signal from an oscillator machine to the neighbor fx-machine with stereo-outputs.
 
 --------
 **ChatGPT**: Great, that sounds like a very powerful and flexible module. Here are some additional sections that you may want to include in your documentation based on the features you've described:
