@@ -8,8 +8,12 @@
 ### OP-Engine
  * This is the original 24-bit music-synthesizer-for-android implementation.
 
+<!---
+
 ### Midi control & [Sysex](https://github.com/eh2k/squares-and-circles/blob/main/lib/msfa/doc/sysex-format.txt)
   * Send full 32 voice DX7 sysex  `amidi -p hw:1 -s ROM1A.SYX`
       * DXFM-Patch is permanently stored in flash separated from the general patch data (Consider the limited number of write operations ~100K)
-  * Send single voice sysex --> https://synthmata.com/volca-fm/
+  * Send single voice sysex -- https://synthmata.com/volca-fm/
       * Voice is temporary overwritten, will be permanently stored as DXFM-Patch [triggered by general patch saving - pressing both encoders]
+
+-->
