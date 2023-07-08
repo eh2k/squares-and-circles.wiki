@@ -1,5 +1,4 @@
-
-## Concept
+# Concept
 
 Similar to Monomachine and Machinedrum here we have basically 4 configurable tracks. Each track can be assigned with a synthesizer machine, controlled by a trigger and CV input. 
 As there are mono and stereo machines, the generated audio signal is routed to one or two neighbor DAC outputs by default.
