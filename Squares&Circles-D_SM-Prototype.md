@@ -18,4 +18,9 @@
 
 <img src="https://user-images.githubusercontent.com/11786292/199604075-6a593156-841b-4c04-85b4-e77a4af4fcfe.jpg" height="600"/>
 
+### Second Prototype ?!
 
+* Six Encoders
+* Six Track/Engine selection buttons/leds
+
+![Proto2](https://github.com/eh2k/squares-and-circles/assets/11786292/a23870fa-72df-43c8-93cf-e6598c33a1d6)
