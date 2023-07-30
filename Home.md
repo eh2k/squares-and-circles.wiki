@@ -1,4 +1,4 @@
-# Concept
+## Concept
 
 Similar to Monomachine and Machinedrum here we have basically 4 configurable tracks. Each track can be assigned with a synthesizer machine, controlled by a trigger and CV input. 
 As there are mono and stereo machines, the generated audio signal is routed to one or two neighbor DAC outputs by default.
@@ -37,6 +37,9 @@ E.g you can chain the mono audio signal from an oscillator machine to the neighb
   * Waveforms 
   * Virt.Analog, Waveshaping, FM, Grain, Additive, Wavetable, Chord
   * Resonator
+* **SYNTH**
+  * [DxFM](https://github.com/eh2k/squares-and-circles/wiki/DxFM)
+  * [Open303](https://github.com/eh2k/squares-and-circles/wiki/Open303)
 * **Stereo-FX**
   * Reverb, ReverbSC, Rev-Dattorro, Delay, Gated-Reverb, Reverb-HP-LP
 * **SPEECH**
@@ -63,7 +66,10 @@ Machines/Engines are controlled by individual parameters.
 For each parameter a modulation can be assigned:
   * **CV**:
     * SRC: `C1`, `C2`, `C3`, `C4`
-    * OP: `THRU`, `S&H-T1`, `S&H-T1`, `S&H-T1`, `S&H-T1`, `T&H-T1`, `T&H-T1`, `T&H-T1`, `T&H-T1`
+    * OP: `THRU`, `S&H-T1`, `S&H-T2`, `S&H-T3`, `S&H-T4`, `T&H-T1`, `T&H-T2`, `T&H-T3`, `T&H-T4`
+      * THRU - Thru Input
+      * S&H - Sample and Hold
+      * T&H - Track and Hold
     * Hints:
       * Parameter 0 (top-left) is mainly used for V/OCT control. Thus, one single V/OCT signal / CV-Input can be shared by using modulation on parameter-0 with attenuverter = +1 (-3V..+6V) range. It is also possible to select the V/OCT input in the io-configuration page.
       * All other parameters can be modulated via CV-input with a assumed voltage-range of -4V..4V at 2kHz sample rate.
@@ -78,7 +84,10 @@ For each parameter a modulation can be assigned:
     * TRIG: `-`, `!`, `T1`, `T2`, `T3`, `T4`, `C1`, `C2`, `C3`, `C4`
     * SHAPE
     * FREQUENCY
-
+  * **EF**: Envelope Follower
+    * SRC: `C1`, `C2`, `C3`, `C4`
+    * ATTACK
+    * RELEASE
  > <sup>`!` = current engine trigger</sup>  
  
  All modulatiuonation have an attenuverter parameter (-/+).
@@ -90,9 +99,11 @@ For each parameter a modulation can be assigned:
 
 <sup>[Long press [RIGHT]] enters the I/O-Configuration page.</sup>
 
-The I/O-Configuration page lets you virtually patch the engine with the hardware ports. Depending on the engine interface, trigger, gate, accent and V/OCT can be configured. In addition to the trigger, which is set with a rising edge, a gate state is also provided, that can be processed by the engine. Engines like Closed/Open-HiHats have an additional accent input - this works technically like a second trigger. The V/OCT input can optionally be quantized and transposed. In addition to the Tx inputs, the Cx inputs can also be used as a source for triggers and accents.
+The I/O-Configuration page lets you virtually patch the engine with the hardware ports. Depending on the engine interface, trigger, gate, accent and V/OCT can be configured. In addition to the trigger, which is set with a rising edge, a gate state is also provided, that can be processed by the engine. Engines like Closed/Open-HiHats have an additional accent input - this works technically like a second trigger. The V/OCT input can optionally be quantized and transposed. In addition to the Tx inputs, the Cx inputs can also be used as a source for triggers and accents. The output can be configured as mono or stereo. Several engines can share the same output - the signal is mixed.
 
-<img align="right" src="https://github.com/eh2k/squares-and-circles/blob/main/doc/config.bmp" width=196px />
+### Ctrl / Inputs
+
+<img align="right" src="https://github.com/eh2k/squares-and-circles/blob/main/doc/inputs.png" width=196px />
 
 *In case the Engine supports Triggers/Gates - Trigger Input is configurable:*
 
@@ -104,7 +115,7 @@ The I/O-Configuration page lets you virtually patch the engine with the hardware
 
  * **CV-Input**: `-`, `C1`, `C2`, `C3`, `C4`
    * V/OCT: -3V..6V for frequency-control (default)
- * **Quantizer**: [Off, Semitones, Ionian, Dorian, ...](src/braids/quantizer_scales.h)
+ * **Quantizer**: [Off, Semitones, Ionian, Dorian, ...](lib/braids/quantizer_scales.h)
  * **Transpose**: -48 to 24  (default -24)
 
 *In case the Engine supports Accents (Closed/Open HighHat) - Accent Input is configurable:*
@@ -113,10 +124,10 @@ The I/O-Configuration page lets you virtually patch the engine with the hardware
    * `-`
    * `T1`, `T2`, `T3`, `T4`, `C1`, `C2`, `C3`, `C4` 
 
-<img align="right" src="https://github.com/eh2k/squares-and-circles/blob/main/doc/config_fx.bmp" width=196px />
+<img align="right" src="https://github.com/eh2k/squares-and-circles/blob/main/doc/inputs2.png" width=196px />
 
 *In case the Engine is an AUDIO_PROCESSOR - Input signal mix is configurable:*
- * **Aux-Input**: `---`, `C1`, `C2`, `C3`, `C4` 
+ * **Aux-Input**: `-`, `C1`, `C2`, `C3`, `C4` 
    * AUX-IN: -3V..3V for additional audio source for effects (prefer CV4).
  * **Insert-1**: Feed-in signal from engine-1
  * **Insert-2**: Feed-in signal from engine-2
@@ -125,11 +136,19 @@ The I/O-Configuration page lets you virtually patch the engine with the hardware
 
 <br/>
 
-*Volume-Control*
+### Mix / Outputs
 
- * **Output-Gain**: Add extra-gain to the output (Mono/Stereo)  
+<img align="right" src="https://github.com/eh2k/squares-and-circles/blob/main/doc/outputs2.png" width=196px />
+
+ * **Level**: Output volume level
    - can result in distortion
    - not available on CV-Engines
+ * **Pan**: Stereo panning
+   - on stereo engines with mono output, panning is also used for mixing
+ * **Output**
+   * `-`, `A`, `A+B`, `B`, `C`, `C+D`, `D`
+     - The option `-(no output)` is useful if the signal is to be routed into an AUDIO_PROCESSOR engine
+   
 
 <br/>
 <div style="page-break-after: always;"></div>
@@ -138,7 +157,7 @@ The I/O-Configuration page lets you virtually patch the engine with the hardware
 
 <sup>[Long press [LEFT] + [RIGHT]] enters the MIDI-Settings page.</sup>
 
-The MIDI-Settings page lets you select the MIDI-Input. MIDI via USB is active by default - alternatively the [T1 input can be used as MIDI-Input](#-midi-expander). Each engine can be assigned to a MIDI-Channel - it is possible to control single mono engines together polyphonically (for this all engines have to be set to the same midi channel). [Midi-Engines](https://github.com/eh2k/squares-and-circles/wiki/Code-Snippeds#midiengine) consume the MIDI-Stream directly, therefore the MIDI-Messages are not converted as incoming CVs or triggers.
+The MIDI-Settings page lets you select the MIDI-Input. MIDI via USB is active by default - alternatively the [T1 input can be used as MIDI-Input](#-midi-expander). Each engine can be assigned to a MIDI-Channel - it is possible to control single mono engines together polyphonically (for this all engines have to be set to the same midi channel). [Midi-Engines](src/polyVA.cxx) consume the MIDI-Stream directly, therefore the MIDI-Messages are not converted as incoming CVs or triggers.
 
 <img align="right" src="https://github.com/eh2k/squares-and-circles/blob/main/doc/config_midi.bmp" width=196px />
 
@@ -192,7 +211,8 @@ The MIDI-Settings page lets you select the MIDI-Input. MIDI via USB is active by
     * 
   * In the same way as raising the level ([see description](https://ornament-and-cri.me/hardware-basics/)), you can bring the V_bias (default 1.25V) to ~1.0V by modifying the voltage divider. Instead of the two 47K resistors, the ratio should be about 47K / 31.2K - one possibility would be to [solder a 100K resistor in parallel to the lower 47K resistor (uO_C:R14).](http://lushprojects.com/circuitjs/circuitjs.html?ctz=CQAgjCAMB0l3BWEBmATNA7AhAOBjVIAWfbEInEJfKgUwFowwAoAJXFUqdRADYjwYHpHDkRYaKiQSpUKNATMAhiCm8OlImg0guPRjzDx44WELABOZFuRwcnPKcjmSGChZwY8W8McjMAJx1uVUguITlUIgs4ZgB3UPCeNUFhQNUEdRForLkjY2YAYwz1bS0ebRF0Swtauvq6nAYmKkwcSAQLBCIMfmQcVyQYOBYElJCU-ih4kr4BFIppsczyShTKmfKUHi2p-wTdgS2hSn3yC3UTqgtDTmmg47ucnSrCGfXklZEz56vn7-eKzARAEYEuIPuIHo2mBAmhhhuch68HS8JAFyhMIh2QwKIA5piEfptIRTtN2GiMfQphjvmJVAo5N8FOkweAIWzLMJfAUEpzEWiuUtwOC4ViBP4APZyParXgYXzyeCWBDIIRDVRyZDMaUtWVESC1UJK+AWXqZWQQUEQZDgDVgJDaoA) 
 
-## Hardware setup procedure (automatically on first startup)
+## Hardware setup procedure 
+  > Use [![WebFlasher](https://img.shields.io/badge/Firmware-WebFlasher-blue)](https://eh2k.github.io/□●/flash/?firmware)  to enter callibration mode, or execute advanced setup commands </br>
   >Power on the module with the [LEFT] button pressed for entering the setup procedure.
 
 ### Display setup
@@ -237,16 +257,17 @@ To callibrate the ADC `0V` reference, remove all patch cables from the module. U
 
 ## ⧉ Conclusions and the future 
  
-The project was originally a kind of research that I did over half a year. The current O_C hardware could certainly be optimized. As you know, the DAC and the display share the SPI port - this is not ideal for simultaneous operation (display updates are sometimes audible). Furthermore, the Teensy 4.0 does not have "high-end" ADCs - my focus here was to achieve operation at audio rate (aux input) - the issue of noise has not been the focus so far.
+The project was originally a kind of research that I did over half a year. The current O_C hardware could certainly be optimized. As you know, the DAC and the display share the SPI port - this is not ideal for simultaneous operation. Furthermore, the Teensy 4.0 does not have "high-end" ADCs - my focus here was to achieve operation at audio rate (aux input) - the issue of noise has not been the focus so far.
 
 At the moment I like to make the project partially available to the community as open-source, so that everyone has the possibility to adapt and experiment with it. 
 
 ## License
 
-The application code respectively the suite of machines/engines is released under the MIT license. 
+The application code respectively the suite of machines/engines is released under permissive software licenses. 
 For licenses e.g. the copyright holders of 3rd-party libraries - see the header of individual source code files or readme/license file in the sub folder.
 
-The previously mentioned "libmachine", a hardware abstraction layer, will remain "closed software" until I follow some not yet discarded ideas. This is to prevent the firmware from being forked/ported to similar digital Eurorack modules and some theoretical licensing questions. So if you consider commercially distributing hardware with this firmware, please contact me (eh2k◯gmx.de). 
+The previously mentioned "libmachine", a hardware abstraction layer, will remain "closed source" until I follow some not yet discarded ideas. This is to prevent the firmware from being forked/ported to similar digital Eurorack modules and some theoretical licensing questions. 
+If you consider commercially distributing hardware with this firmware, please contact me (eh2k◯gmx.de). 
 
 <!--
 ````
