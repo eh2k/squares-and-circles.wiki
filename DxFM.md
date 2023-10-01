@@ -8,6 +8,8 @@
 ### OP-Engine
  * This is the original 24-bit music-synthesizer-for-android implementation.
 
+#### PATCHES
+ * https://yamahablackboxes.com/collection/yamaha-dx7-synthesizer/patches/
 <!---
 
 ### Midi control & [Sysex](https://github.com/eh2k/squares-and-circles/blob/main/lib/msfa/doc/sysex-format.txt)
