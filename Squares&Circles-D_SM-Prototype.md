@@ -18,6 +18,12 @@
 
 <img src="https://user-images.githubusercontent.com/11786292/199604075-6a593156-841b-4c04-85b4-e77a4af4fcfe.jpg" height="600"/>
 
+### Rev B ?!
+* Two Color Buttons
+* 1.5" OLED
+
+![revb_](https://github.com/eh2k/squares-and-circles/assets/11786292/93442932-eb5a-4c48-9fd0-d8587ab0166b)
+
 ### Second Prototype ?!
 
 * Six Encoders
@@ -25,9 +31,4 @@
 
 ![Proto2](https://github.com/eh2k/squares-and-circles/assets/11786292/a23870fa-72df-43c8-93cf-e6598c33a1d6)
 
-### First Prototype Rev B ?!
-* Two Color Buttons
-* 1.5" Display
-
-![revb_](https://github.com/eh2k/squares-and-circles/assets/11786292/93442932-eb5a-4c48-9fd0-d8587ab0166b)
 
