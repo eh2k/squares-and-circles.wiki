@@ -29,4 +29,5 @@
 * Two Color Buttons
 * 1.5" Display
 
-![image](https://github.com/eh2k/squares-and-circles/assets/11786292/eba3bb59-2f04-4c75-9ca5-1e65c3587a59)
+![revb_](https://github.com/eh2k/squares-and-circles/assets/11786292/93442932-eb5a-4c48-9fd0-d8587ab0166b)
+
