@@ -182,34 +182,11 @@ The MIDI-Settings page lets you select the MIDI-Input. MIDI via USB is active by
     |  26 |  38 |        6        |  * |
     |  27 |  39 |        7        |  * |
     ````
-
-#### **⦾ Midi-Expander**
-   
-   Trigger-port TR1 is also suitable for Midi-In.
-   Although the connection does not comply with the [MIDI standard](https://minimidi.world/?fbclid=IwAR31TqOyRkvdwaLYCxoU2a89hcy2PF3hltCtRKD7IzD5HbZqzn3m9NmiZzc#types) - for me this solution is more practical than the alternative via USB.
-   <img src="https://github.com/eh2k/squares-and-circles/blob/main/doc/midi2ts.png" width=80% />
-
 <div style="page-break-after: always;"></div>
 
 # Supported Hardware  
 
-## Ornament-and-Crime
-### Build-guide
-  * http://ornament-and-cri.me/ 
-  * https://github.com/jakplugg/uO_c
-
-### Teensy4.x - required drop-in replacement for Teensy3
-  * CPU speed at 500MHz (~100mA power draw on +12V bus)
-  * DAC operation at 48kHz per channel
-  * ADC 12-bit (10bit + noise)
-> **HINT**:
-  if the [POGO Pin](https://www.modwiggler.com/forum/viewtopic.php?p=2867702#p2867702) is soldered - cover the bottom of the teensy with insulating tape - all other pins are compatible with T4 to T3 (see pjrc). Be careful with connecting USB and power at the same time - if you have VIN/VUSB connected.
-
-### Optional DAC-voltage-range-mod (-5V..+5V Range)
-  * O_C DAC was initially designed for CV-control within range from -3.75V to +6.25V. 
-  * The range is not ideal for audio A/C signals in the Eurorack. However, it is easily possible to lower the range to -5V..+5V.
-    * 
-  * In the same way as raising the level ([see description](https://ornament-and-cri.me/hardware-basics/)), you can bring the V_bias (default 1.25V) to ~1.0V by modifying the voltage divider. Instead of the two 47K resistors, the ratio should be about 47K / 31.2K - one possibility would be to [solder a 100K resistor in parallel to the lower 47K resistor (uO_C:R14).](http://lushprojects.com/circuitjs/circuitjs.html?ctz=CQAgjCAMB0l3BWEBmATNA7AhAOBjVIAWfbEInEJfKgUwFowwAoAJXFUqdRADYjwYHpHDkRYaKiQSpUKNATMAhiCm8OlImg0guPRjzDx44WELABOZFuRwcnPKcjmSGChZwY8W8McjMAJx1uVUguITlUIgs4ZgB3UPCeNUFhQNUEdRForLkjY2YAYwz1bS0ebRF0Swtauvq6nAYmKkwcSAQLBCIMfmQcVyQYOBYElJCU-ih4kr4BFIppsczyShTKmfKUHi2p-wTdgS2hSn3yC3UTqgtDTmmg47ucnSrCGfXklZEz56vn7-eKzARAEYEuIPuIHo2mBAmhhhuch68HS8JAFyhMIh2QwKIA5piEfptIRTtN2GiMfQphjvmJVAo5N8FOkweAIWzLMJfAUEpzEWiuUtwOC4ViBP4APZyParXgYXzyeCWBDIIRDVRyZDMaUtWVESC1UJK+AWXqZWQQUEQZDgDVgJDaoA) 
+ * [Ornament-and-Crime](https://github.com/eh2k/squares-and-circles/wiki/Ornament%E2%80%90and%E2%80%90Crime)
 
 ## Hardware setup procedure 
   > Use [![WebFlasher](https://img.shields.io/badge/Firmware-WebFlasher-blue)](https://eh2k.github.io/□●/flash/?firmware)  to enter callibration mode, or execute advanced setup commands </br>
@@ -254,39 +231,3 @@ To callibrate the ADC `0V` reference, remove all patch cables from the module. U
 * The output voltage is set by the cv input voltage (DACx = ADCx).
 
 <br/>
-
-## ⧉ Conclusions and the future 
- 
-The project was originally a kind of research that I did over half a year. The current O_C hardware could certainly be optimized. As you know, the DAC and the display share the SPI port - this is not ideal for simultaneous operation. Furthermore, the Teensy 4.0 does not have "high-end" ADCs - my focus here was to achieve operation at audio rate (aux input) - the issue of noise has not been the focus so far.
-
-At the moment I like to make the project partially available to the community as open-source, so that everyone has the possibility to adapt and experiment with it. 
-
-## License
-
-The application code respectively the suite of machines/engines is released under permissive software licenses. 
-For licenses e.g. the copyright holders of 3rd-party libraries - see the header of individual source code files or readme/license file in the sub folder.
-
-The previously mentioned "libmachine", a hardware abstraction layer, will remain "closed source" until I follow some not yet discarded ideas. This is to prevent the firmware from being forked/ported to similar digital Eurorack modules and some theoretical licensing questions. 
-If you consider commercially distributing hardware with this firmware, please contact me (eh2k◯gmx.de). 
-
-<!--
-````
- _______________
-|***************|
-|*             *|
-|*             *|
-|***************|
-|               |
-| [BL]     [BR] |
-|               |
-| (EL)     (ER) |
-|               |
-|( ) ( ) ( ) ( )|
-|               |
-|( ) ( ) ( ) ( )|
-|               |
-|( ) ( ) ( ) ( )|
-|_______________|
-````
--->
-
