@@ -24,3 +24,9 @@
 * Six Track/Engine selection buttons/leds
 
 ![Proto2](https://github.com/eh2k/squares-and-circles/assets/11786292/a23870fa-72df-43c8-93cf-e6598c33a1d6)
+
+### First Prototype Rev B ?!
+* Two Color Buttons
+* 1.5" Display
+
+![image](https://github.com/eh2k/squares-and-circles/assets/11786292/eba3bb59-2f04-4c75-9ca5-1e65c3587a59)
