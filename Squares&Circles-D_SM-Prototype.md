@@ -22,7 +22,8 @@
 * Two Color Buttons
 * 1.5" OLED (The lower 5mm of the display pcb would have to be cut off)
 
-![revb_](https://github.com/eh2k/squares-and-circles/assets/11786292/93442932-eb5a-4c48-9fd0-d8587ab0166b)
+![image](https://github.com/eh2k/squares-and-circles/assets/11786292/c7487a4d-9057-47c1-888e-9858758f5925)
+
 
 ### Second Prototype ?!
 
