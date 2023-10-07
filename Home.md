@@ -187,6 +187,7 @@ The MIDI-Settings page lets you select the MIDI-Input. MIDI via USB is active by
 # Supported Hardware  
 
  * [Ornament-and-Crime](https://github.com/eh2k/squares-and-circles/wiki/Ornament%E2%80%90and%E2%80%90Crime)
+ * [DSM0](https://github.com/eh2k/squares-and-circles/wiki/Squares&Circles-D_SM-Prototype)
 
 ## Hardware setup procedure 
   > Use [![WebFlasher](https://img.shields.io/badge/Firmware-WebFlasher-blue)](https://eh2k.github.io/□●/flash/?firmware)  to enter callibration mode, or execute advanced setup commands </br>
