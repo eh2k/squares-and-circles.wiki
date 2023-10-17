@@ -1,4 +1,4 @@
-### Rev A
+# Rev A
 ```
 * 10HP
 * daisy submodule
@@ -40,7 +40,7 @@
 
 <hr/>
 
-### Rev B ?!
+# Rev B ?!
 ```
 * 10HP
 * Bipolar LED Buttons
@@ -49,7 +49,7 @@
 ![image](https://github.com/eh2k/squares-and-circles/assets/11786292/c7487a4d-9057-47c1-888e-9858758f5925)
 
 
-### Second Prototype ?!
+# Second Prototype ?!
 ```
 * 16HP
 * Six Encoders
