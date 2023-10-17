@@ -1,5 +1,5 @@
-<img align="right" src="https://user-images.githubusercontent.com/11786292/199580713-4a395f1d-ecd9-46da-8158-f1142c7eca94.svg" width="250" />
-
+## Rev A
+```
 * 10HP
 * 8 x CV-In (1-8)
 * 2 x Audio-In or CV-Out (0-5V)
@@ -9,27 +9,51 @@
 * 2 x Encoder
 * 128x64 Oled Display
 * Midi-In or Led-Button
+```
+<table>
+<tr>
+<td>
+<img src="https://user-images.githubusercontent.com/11786292/199604075-6a593156-841b-4c04-85b4-e77a4af4fcfe.jpg" height="800" />
+</td>
+<td>
+<img src="https://user-images.githubusercontent.com/11786292/199580713-4a395f1d-ecd9-46da-8158-f1142c7eca94.svg" height="800" />
+</td>
+<td>
+
+[![](https://img.youtube.com/vi/lNC6JGtgr8k/0.jpg)](https://www.youtube.com/watch?v=lNC6JGtgr8k)
+
+</td>
+
+</tr>
+</table>
+
+<td>
+
+</td>
+<!--
+<td>
+<img src="https://user-images.githubusercontent.com/11786292/199604413-df9e67ec-d06c-41ec-8157-a3b8d10549f0.jpg"/>
+<img src="https://user-images.githubusercontent.com/11786292/200117675-baf80d86-6cb5-42c8-9e1a-ffdbdc24138d.png"/>
+</td>
+-->
 
 <hr/>
 
-<img src="https://user-images.githubusercontent.com/11786292/199604413-df9e67ec-d06c-41ec-8157-a3b8d10549f0.jpg" height="600"/>
-<img src="https://user-images.githubusercontent.com/11786292/200117675-baf80d86-6cb5-42c8-9e1a-ffdbdc24138d.png" height="600"/>
-
-
-<img src="https://user-images.githubusercontent.com/11786292/199604075-6a593156-841b-4c04-85b4-e77a4af4fcfe.jpg" height="600"/>
-
 ### Rev B ?!
-* Two Color Buttons
+```
+* 10HP
+* Bipolar LED Buttons
 * 1.5" OLED (The lower 5mm of the display pcb would have to be cut off)
-
+```
 ![image](https://github.com/eh2k/squares-and-circles/assets/11786292/c7487a4d-9057-47c1-888e-9858758f5925)
 
 
 ### Second Prototype ?!
-
+```
+* 16HP
 * Six Encoders
 * Six Track/Engine selection buttons/leds
-
+```
 ![Proto2](https://github.com/eh2k/squares-and-circles/assets/11786292/a23870fa-72df-43c8-93cf-e6598c33a1d6)
 
 
