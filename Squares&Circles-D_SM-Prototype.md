@@ -13,10 +13,10 @@
 <table>
 <tr>
 <td>
-<img src="https://user-images.githubusercontent.com/11786292/199604075-6a593156-841b-4c04-85b4-e77a4af4fcfe.jpg" height="500" />
+<img src="https://user-images.githubusercontent.com/11786292/199604075-6a593156-841b-4c04-85b4-e77a4af4fcfe.jpg" height="450" />
 </td>
 <td>
-<img src="https://user-images.githubusercontent.com/11786292/199580713-4a395f1d-ecd9-46da-8158-f1142c7eca94.svg" height="500" />
+<img src="https://user-images.githubusercontent.com/11786292/199580713-4a395f1d-ecd9-46da-8158-f1142c7eca94.svg" height="450" />
 </td>
 <td>
 
