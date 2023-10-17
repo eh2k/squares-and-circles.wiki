@@ -1,6 +1,7 @@
 ## Rev A
 ```
 * 10HP
+* daisy submodule
 * 8 x CV-In (1-8)
 * 2 x Audio-In or CV-Out (0-5V)
 * 2 x Audio-Out
