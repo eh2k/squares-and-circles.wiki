@@ -32,7 +32,7 @@
 
 | LED-Button | Midi-In | 
 |---------|------------|
-| <img src="https://github.com/eh2k/squares-and-circles/assets/11786292/15501fec-6266-4456-b5ab-9664b21a7762" height="390"/> | <img src="https://github.com/eh2k/squares-and-circles/assets/11786292/7bd0189c-e61f-4df0-ae10-e25217d44381" height="390"/> |
+| <img src="https://github.com/eh2k/squares-and-circles/assets/11786292/15501fec-6266-4456-b5ab-9664b21a7762" height="200"/> | <img src="https://github.com/eh2k/squares-and-circles/assets/11786292/7bd0189c-e61f-4df0-ae10-e25217d44381" height="200"/> |
 
 <!--
 <td>
