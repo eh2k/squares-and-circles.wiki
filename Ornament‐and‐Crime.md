@@ -6,8 +6,9 @@
   * CPU speed at 500MHz (~100mA power draw on +12V bus)
   * DAC operation at 48kHz per channel
   * ADC 12-bit (10bit + noise)
-> **HINT**:
-  if the [POGO Pin](https://www.modwiggler.com/forum/viewtopic.php?p=2867702#p2867702) is soldered - cover the bottom of the teensy with insulating tape - all other pins are compatible with T4 to T3 (see pjrc). Be careful with connecting USB and power at the same time - if you have VIN/VUSB connected.
+
+> [!WARNING]
+> If the [POGO Pin](https://www.modwiggler.com/forum/viewtopic.php?p=2867702#p2867702) is soldered - cover the bottom of the teensy with insulating tape - all other pins are compatible with T4 to T3 (see pjrc). Be careful with connecting USB and power at the same time - if you have VIN/VUSB connected.
 
 ### Optional DAC-voltage-range-mod (-5V..+5V Range)
   * O_C DAC was initially designed for CV-control within range from -3.75V to +6.25V. 
