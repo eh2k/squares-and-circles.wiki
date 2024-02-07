@@ -9,6 +9,7 @@
  * This is the original 24-bit music-synthesizer-for-android implementation.
 
 #### PATCHES
+ * Use [![WebFlasher](https://img.shields.io/badge/Firmware-WebFlasher-blue)](https://eh2k.github.io/□●/flash/?firmware)  for loading custom DxFM patches.
  * https://yamahablackboxes.com/collection/yamaha-dx7-synthesizer/patches/
 <!---
 
