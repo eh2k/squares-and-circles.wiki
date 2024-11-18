@@ -1,3 +1,5 @@
+# SEQ/TuringMachine
+
 ![image](https://github.com/user-attachments/assets/41624bdf-09f9-41b7-9697-42a4cdb1e023)
 
 ## Overview
