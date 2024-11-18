@@ -10,7 +10,7 @@ It uses a 16-bit shift register to generate looping or evolving sequences of gat
 
 ### **Prob (Probability)**
 - **Range**: 0–100%
-- **Description**: Sets the probability of flipping the input bit. At 0%, bits are never flipped, maintaining a static sequence. At 100%, bits are always flipped, creating highly random sequences.
+- **Description**: Sets the probability of flipping the input bit. At 0%, bits are never flipped, maintaining a static sequence. At 100%, bits are always flipped.
 
 ### **Length**
 - **Description**: Defines the loop length by determining which bit in the 16-bit shift register is used as the input.
@@ -18,7 +18,7 @@ It uses a 16-bit shift register to generate looping or evolving sequences of gat
   - Longer lengths allow for evolving sequences.
 
 ### **Out-1 / Out-2**
-These parameters control the behavior of the module's two outputs, **CV1** and **CV2**, independently.
+These parameters control the behavior of the two outputs.
 
 #### Output Modes:
 - **Pulse: 1**  
@@ -54,8 +54,4 @@ These parameters control the behavior of the module's two outputs, **CV1** and *
      - Use **CV** for melodic voltage sequences.
 
 4. **Reset and Repeat**:  
-   Modify **Prob** or **Length**, then reset the module to return to the saved seed and create consistent, repeating patterns.
-
----
-
-This module provides endless possibilities for creative sequencing, blending structure with randomness to inspire unique musical results. Happy patching!
+   Modify **Prob** or **Length**, then reset the sequencer to return to the saved seed and create consistent, repeating patterns.
