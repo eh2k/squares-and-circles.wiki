@@ -6,7 +6,7 @@
 
 3. Zip the project and post it here in this issue.
 
-The drumkits posted here can be uploaded to your □●-device from the [https://eh2k.github.io/□●/drumsynth/](https://eh2k.github.io/%E2%96%A1%E2%97%8F/drumsynth/) page (work in progress).
+The drumkits posted [here](https://github.com/eh2k/squares-and-circles/issues/130) can be uploaded to your □●-device from the [https://eh2k.github.io/□●/drumsynth/](https://eh2k.github.io/%E2%96%A1%E2%97%8F/drumsynth/) page (work in progress).
 
 -----
 
