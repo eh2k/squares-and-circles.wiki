@@ -6,7 +6,13 @@
  - 🚧 work in progress... 
 
 ## Todo:
- - IO-Port-Naming (Panel design, with extensions)
+ - IO-Port-Naming (Panel design)
+ - [x] ADC 8 x 48kHz sampling
+ - [x] Trigs/CV 
+ - [x] DAC8568 - 8 x 48kHz audio output
+ - [x] Audio in/out 
+ - [ ] SD-Card (usecases: eeprom-emu replacement)
+ - [ ] PS-RAM
  - USB-Host:
    - [x] Midi-Device support (Midi-In is merged as one internal midi-stream)
    - [ ] MSC support
