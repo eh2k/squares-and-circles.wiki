@@ -11,7 +11,6 @@
  - [x] Trigs/CV 
  - [x] DAC8568 - 8 x 48kHz audio output
  - [x] Audio in/out 
- - [ ] SD-Card (usecases: eeprom-emu replacement)
  - [ ] PS-RAM
  - USB-Host:
    - [x] Midi-Device support (Midi-In is merged as one internal midi-stream)
@@ -21,6 +20,6 @@
    - [x] Midi-Out (Midi-Thru = internal midi-stream)
  - SD-Card
    - [ ] loading apps..
-   - [ ] patch saving
+   - [ ] patch saving (eeprom-emu replacement)
  - IC2-Port
    - [ ] extended Display / UI
