@@ -4,9 +4,13 @@
 
 2. Read the documentation and create your dream drumkit ;-)
 
-3. Zip the project and post it here in this issue.
+3. Zip the project and post it in [issue #130](https://github.com/eh2k/squares-and-circles/issues/130).
 
-The drumkits posted [here](https://github.com/eh2k/squares-and-circles/issues/130) can be uploaded to your □●-device from the [https://eh2k.github.io/□●/drumsynth/](https://eh2k.github.io/%E2%96%A1%E2%97%8F/drumsynth/) page (work in progress).
+The drumkits posted there can be uploaded to your □●-device from the [https://eh2k.github.io/□●/drumsynth/](https://eh2k.github.io/%E2%96%A1%E2%97%8F/drumsynth/) page (work in progress).
+
+Kits flashed before 2026-10 have the old format and stay silent with the current firmware: open the kit on that page
+and flash it again. The engine itself: [DRUMKITS/DrumSynth](https://github.com/eh2k/squares-and-circles/blob/main/app/DRUMKITS/DrumSynth/README.md)
+(parameters, MIDI keys, mix page, the kits of the release).
 
 -----
 

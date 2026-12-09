@@ -1,9 +1,12 @@
+### Firmware
+  * Install the S&C loader with the [web app](https://eh2k.github.io/□●/flash/?target=OC_T40#loader), then the firmware and the apps from its Module page.
+
 ### Build-guide
   * http://ornament-and-cri.me/ 
   * https://github.com/jakplugg/uO_c
 
-### Teensy4.x - required drop-in replacement for Teensy3
-  * CPU speed at 500MHz (~100mA power draw on +12V bus)
+### Teensy 4.0 - required drop-in replacement for the Teensy 3.2
+  * CPU speed at 600MHz (~100mA power draw on +12V bus, measured at 500MHz with an earlier firmware)
   * DAC operation at 48kHz per channel
   * ADC 12-bit (10bit + noise)
 
@@ -22,6 +25,6 @@
 
 #### **⦾ Midi-Expander**
    
-   Trigger-port TR1 is also suitable for Midi-In.
+   Trigger-port TR1 is also suitable for Midi-In (MIDI-Control `USB+T1` on the [CLOCK+TIMING+MIDI settings](https://github.com/eh2k/squares-and-circles#clocktimingmidi-settings)).
    Although the connection does not comply with the [MIDI standard](https://minimidi.world/?fbclid=IwAR31TqOyRkvdwaLYCxoU2a89hcy2PF3hltCtRKD7IzD5HbZqzn3m9NmiZzc#types) - for me this solution is more practical than the alternative via USB.
    <img src="https://github.com/eh2k/squares-and-circles/blob/main/doc/midi2ts.png" width=80% />

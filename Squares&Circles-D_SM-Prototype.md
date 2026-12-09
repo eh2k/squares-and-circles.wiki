@@ -1,15 +1,17 @@
 # Rev A
+> Rev A is the **DSM0**, a supported module of the release. Install the DSM0 bootloader and the S&C loader with the
+> [web app](https://eh2k.github.io/□●/flash/?target=SC_DSM0#loader), then the firmware and the apps from its Module page.
 ```
 * 10HP
 * Daisy Patch Submodule
-* 8 x CV-In (1-8)
-* 2 x Audio-In or CV-Out (0-5V)
-* 2 x Audio-Out
+* 8 x CV-In (1-8), also trigger inputs
+* 2 x Audio-In (A, B) or CV-Out (0-5V, jumpers; not used by the firmware)
+* 2 x Audio-Out (C, D), DC-coupled: audio and CV
 * 3 x Buttons
 * 1 x Led
 * 2 x Encoder
 * 128x64 Oled Display
-* Midi-In or Led-Button
+* Midi-In or Led-Button (MENU) - one footprint, a board has one of them; MIDI out over USB only
 ```
 <table>
 <tr>
